@@ -1,0 +1,10 @@
+{
+  "name": "decision-box",
+  "version": "1.0.0",
+  "description": "Every decision Claude needs from you becomes a clickable Yes / No / Hold card, with the recommended answer first and a one-line Impact on Operations.",
+  "author": { "name": "Leedly", "url": "https://leedly.com" },
+  "homepage": "https://github.com/LeedlyAi/decision-box",
+  "repository": "https://github.com/LeedlyAi/decision-box",
+  "license": "MIT",
+  "keywords": ["decisions", "approvals", "AskUserQuestion", "workflow", "operators"]
+}

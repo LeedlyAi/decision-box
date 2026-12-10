@@ -1,0 +1,12 @@
+{
+  "name": "leedly",
+  "owner": { "name": "Leedly", "url": "https://leedly.com" },
+  "metadata": { "description": "Claude Code plugins from Leedly." },
+  "plugins": [
+    {
+      "name": "decision-box",
+      "source": "./plugins/decision-box",
+      "description": "Every decision Claude needs from you becomes a clickable Yes / No / Hold card, with the recommended answer first and a one-line Impact on Operations. No more questions buried in paragraph six."
+    }
+  ]
+}
